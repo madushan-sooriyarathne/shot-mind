@@ -14,9 +14,11 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
+    "@openrouter/ai-sdk-provider": "^3.0.0",
     "@supabase/ssr": "^0.12.4",
     "@supabase/supabase-js": "^2.112.2",
     "@t3-oss/env-nextjs": "^0.13.11",
+    "ai": "^7.0.55",
     "clsx": "^2.1.1",
     "dotenv-cli": "^11.0.0",
     "drizzle-orm": "^0.45.2",
