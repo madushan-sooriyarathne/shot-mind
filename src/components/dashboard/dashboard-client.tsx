@@ -1,6 +1,7 @@
 "use client";
 
 import type { screenshots } from "@db/schema";
+import { createClient } from "@lib/supabase/client";
 import type { InferSelectModel } from "drizzle-orm";
 import { Loader2, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -20,10 +21,16 @@ export function DashboardClient({ initialData }: { initialData: Screenshot[] }) 
 
   useEffect(() => {
     if (hasPending) {
-      const interval = setInterval(() => {
-        router.refresh();
-      }, 3000);
-      return () => clearInterval(interval);
+      const supabase = createClient();
+      const channel = supabase
+        .channel("realtime-screenshots")
+        .on("postgres_changes", { event: "*", schema: "public", table: "screenshots" }, () => {
+          router.refresh();
+        })
+        .subscribe();
+      return () => {
+        supabase.removeChannel(channel);
+      };
     }
   }, [hasPending, router]);
 

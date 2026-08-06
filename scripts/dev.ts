@@ -12,9 +12,9 @@ async function main() {
       });
       const url = listener.url();
       if (url) {
-        process.env.QSTASH_URL = url;
+        process.env.APP_URL = url;
         console.log(`\n> ngrok tunnel established: ${url}`);
-        console.log(`> QSTASH_URL environment variable overridden.\n`);
+        console.log(`> APP_URL environment variable overridden.\n`);
       }
     } catch (error) {
       console.error("> Failed to start ngrok tunnel:", error);

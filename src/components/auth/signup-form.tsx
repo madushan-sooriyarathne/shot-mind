@@ -1,17 +1,17 @@
 "use client";
 
-import { loginAction } from "@app/(auth)/actions";
+import { signupAction } from "@app/(auth)/actions";
 import { Button } from "@components/ui/button";
 import { useRouter } from "next/navigation";
 import { useActionState, useEffect } from "react";
 
-export function LoginForm() {
+export function SignupForm() {
   const router = useRouter();
-  const [state, formAction, isPending] = useActionState(loginAction, undefined);
+  const [state, formAction, isPending] = useActionState(signupAction, undefined);
 
   useEffect(() => {
     if (state?.success) {
-      router.push("/dashboard");
+      router.push("/");
     }
   }, [state, router]);
 
@@ -44,7 +44,7 @@ export function LoginForm() {
       </div>
       {state?.error && <p className="text-red-500 text-sm">{state.error}</p>}
       <Button type="submit" disabled={isPending} className="mt-2">
-        {isPending ? "Logging in..." : "Login"}
+        {isPending ? "Signing up..." : "Sign Up"}
       </Button>
     </form>
   );

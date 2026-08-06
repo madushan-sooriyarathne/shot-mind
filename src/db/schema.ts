@@ -14,6 +14,8 @@ export const screenshots = pgTable("screenshots", {
   summary: text("summary"),
   tags: jsonb("tags").$type<string[]>().default([]).notNull(),
   ocrText: text("ocr_text"),
+  aiProvider: text("ai_provider"),
+  aiModel: text("ai_model"),
   failureReason: text("failure_reason"),
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),

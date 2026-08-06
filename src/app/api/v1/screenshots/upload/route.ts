@@ -16,6 +16,12 @@ export async function POST(req: NextRequest) {
       if (token !== env.API_SECRET_TOKEN) {
         return NextResponse.json({ error: "Invalid API token" }, { status: 401 });
       }
+
+      const supabaseAdmin = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.SUPABASE_SECRET_KEY);
+      const { data: usersData, error } = await supabaseAdmin.auth.admin.listUsers();
+      if (!error && usersData.users.length > 0) {
+        authUserId = usersData.users[0].id;
+      }
     } else {
       const supabase = await createSupabaseServerClient();
       const {

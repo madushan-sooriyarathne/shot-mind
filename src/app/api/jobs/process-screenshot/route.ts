@@ -62,6 +62,8 @@ export async function POST(req: NextRequest) {
         summary: result.summary,
         tags: result.tags,
         ocrText: result.ocrText,
+        aiProvider: result.provider,
+        aiModel: result.model,
         status: "completed",
         updatedAt: new Date(),
       })
