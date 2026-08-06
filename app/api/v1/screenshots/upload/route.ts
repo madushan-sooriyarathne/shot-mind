@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
     const sanitizedFileName = file.name.replace(/[^a-zA-Z0-9.\-_]/g, "_");
     const storagePath = `${userId}/${timestamp}-${sanitizedFileName}`;
 
-    const supabaseAdmin = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY);
+    const supabaseAdmin = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.SUPABASE_SECRET_KEY);
 
     const { error: uploadError } = await supabaseAdmin.storage
       .from("screenshots")
