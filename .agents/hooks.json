@@ -1,0 +1,52 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/block-dangerous-commands.sh\""
+          }
+        ]
+      },
+      {
+        "matcher": "write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/protect-files.sh\""
+          },
+          {
+            "type": "command",
+            "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/warn-large-files.sh\""
+          },
+          {
+            "type": "command",
+            "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/scan-secrets.sh\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/format-on-save.sh\""
+      },
+      {
+        "type": "command",
+        "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/typecheck-on-stop.sh\""
+      },
+      {
+        "type": "command",
+        "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/lint-on-stop.sh\""
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "bash \"/Users/madushan/Developer/shot-mind/.agents/hooks/session-start.sh\""
+      }
+    ]
+  }
+}
