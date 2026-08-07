@@ -4,7 +4,7 @@
 
 **Theme:** light
 
-ShotMind uses a gallery-white product launch language: a porcelain #f4f5f6 canvas with confident bold headlines and phone mockups as the hero artifact. One vivid magenta carries the brand — appearing in the filled CTA, the logo gradient, and link accents — while orange and a peach badge provide small warm punctuation. Typography is geometric and tight-tracked (Roobert at -0.018em), giving copy a designed-objects feel rather than a marketing-brochure feel. The layout is spacious with large 40px-radius cards cradling product screenshots, and a distinctive layer of ghosted feature text on the hero that lists capabilities like museum wall labels.
+ShotMind uses a gallery-white product launch language: a porcelain #f4f5f6 canvas with confident bold headlines and phone mockups as the hero artifact. One vivid magenta carries the brand — appearing in the filled CTA, the logo gradient, and link accents — while orange and a peach badge provide small warm punctuation. Typography is geometric and clean (Geist for UI text, Geist Mono for code and OCR text), giving copy a designed-objects feel rather than a marketing-brochure feel. The layout is spacious with large 40px-radius cards cradling product screenshots, and a distinctive layer of ghosted feature text on the hero that lists capabilities like museum wall labels.
 
 ## Tokens — Colors
 
@@ -23,23 +23,22 @@ ShotMind uses a gallery-white product launch language: a porcelain #f4f5f6 canva
 
 ## Tokens — Typography
 
-### Roobert — All UI text — headlines at 700/56px, section headings at 700/40px, body at 400/16px, caption labels at 500/12px tracked out · `--font-roobert`
+### Geist — All UI text — headlines at 700/56px, section headings at 700/40px, body at 400/16px, caption labels at 500/12px · `--font-sans`
 
-- **Substitute:** Inter, Manrope, or Satoshi for a similarly geometric grotesque with tight tracking
+- **Substitute:** Inter, SF Pro, or Satoshi for a clean geometric sans
 - **Weights:** 400, 500, 600, 700
 - **Sizes:** 12px, 13px, 16px, 18px, 24px, 40px, 56px
 - **Line height:** 1.00–1.50
-- **Letter spacing:** -0.018em on body and display sizes; 0.083em on all-caps labels (12px captions)
-- **OpenType features:** `"ss01" on, "ss02" on, "cv11" on`
-- **Role:** All UI text — headlines at 700/56px, section headings at 700/40px, body at 400/16px, caption labels at 500/12px tracked out
+- **Letter spacing:** -0.018em on display sizes; 0.083em on all-caps labels (12px captions)
+- **Role:** All UI text — headlines at 700/56px, section headings at 700/40px, body at 400/16px, caption labels at 500/12px
 
-### -apple-system — Fallback / system rendering · `--font-apple-system`
+### Geist Mono — Code and OCR Extracted Text · `--font-mono`
 
-- **Substitute:** SF Pro Text
-- **Weights:** 400
-- **Sizes:** 16px
+- **Substitute:** SF Mono, JetBrains Mono, Fira Code
+- **Weights:** 400, 500
+- **Sizes:** 12px, 13px, 14px
 - **Line height:** 1.50
-- **Role:** Fallback / system rendering
+- **Role:** Extracted OCR text, code snippets, metadata attributes
 
 ### Type Scale
 
@@ -93,7 +92,7 @@ ShotMind uses a gallery-white product launch language: a porcelain #f4f5f6 canva
 
 **Role:** Main conversion action — mobile app download, primary CTAs
 
-Background #cc62d5, text #ffffff, font Roobert 500/16px, border-radius 19px, padding 10px 14px. No shadow; the saturated fill alone carries the weight. Letter-spacing inherits the tight body tracking (-0.018em).
+Background #cc62d5, text #ffffff, font Geist 500/16px, border-radius 19px, padding 10px 14px. No shadow; the saturated fill alone carries the weight. Letter-spacing inherits the tight body tracking (-0.018em).
 
 ### Outlined Ghost Button
 
@@ -111,7 +110,7 @@ Background #333537 or #131517, text #ffffff, border-radius 19px, padding 10px 14
 
 **Role:** Inline product-news callout in the hero
 
-Background #fef0e8 (soft peach), text #ec660d, font Roobert 600/12px uppercase, letter-spacing 0.083em, border-radius 4px, padding 2px 8px. Sharp 4px corners deliberately contrast the pill-radius buttons nearby.
+Background #fef0e8 (soft peach), text #ec660d, font Geist 600/12px uppercase, letter-spacing 0.083em, border-radius 4px, padding 2px 8px. Sharp 4px corners deliberately contrast the pill-radius buttons nearby.
 
 ### Phone Mockup Card
 
@@ -123,60 +122,60 @@ Outer panel background #f4f5f6, border-radius 40px, padding 48–64px on all sid
 
 **Role:** Wordmark + gradient icon in nav and hero
 
-Wordmark 'ShotMind' in Roobert 700 lowercase, #131517. Companion icon: 56px rounded square (19px radius) filled with the Plasma Gradient (#8800ff → #a732d6 → #ef79ff radial), with a white abstract glyph centered.
+Wordmark 'ShotMind' in Geist 700 lowercase, #131517. Companion icon: 56px rounded square (19px radius) filled with the Plasma Gradient (#8800ff → #a732d6 → #ef79ff radial), with a white abstract glyph centered.
 
 ### Hero Headline
 
 **Role:** Primary page-level headline
 
-Roobert 700 at 56px, line-height 1.0, letter-spacing -1px, color #131517. Sets in two to three short lines; the tight tracking and weight 700 create a designed-poster feel, not a SaaS-hero feel.
+Geist 700 at 56px, line-height 1.0, letter-spacing -1px, color #131517. Sets in two to three short lines; the tight tracking and weight 700 create a designed-poster feel, not a SaaS-hero feel.
 
 ### Section Heading
 
 **Role:** Feature-section title below the fold
 
-Roobert 700 at 40px, line-height 1.1, letter-spacing -0.72px, color #131517. Used for 'Swap Coins with Zero Fees', 'All your activity. In one place.', and other feature blocks.
+Geist 700 at 40px, line-height 1.1, letter-spacing -0.72px, color #131517. Used for 'Swap Coins with Zero Fees', 'All your activity. In one place.', and other feature blocks.
 
 ### All-Caps Feature Label
 
 **Role:** Museum-label text, section dividers, link accents
 
-Roobert 500 at 12px, uppercase, letter-spacing 0.083em (~1px), color #737577 or #131517. Examples: 'EXPLORE ShotMind FEATURES' under the hero. The tracked-out caps create a print-design rhythm against the bold display headlines.
+Geist 500 at 12px, uppercase, letter-spacing 0.083em (~1px), color #737577 or #131517. Examples: 'EXPLORE ShotMind FEATURES' under the hero. The tracked-out caps create a print-design rhythm against the bold display headlines.
 
 ### Ghosted Feature Text Layer
 
 **Role:** Decorative background texture listing product capabilities
 
-Set at very low opacity (~8–12%) in Roobert 600, color #131517. Words like 'Transaction History', 'Cloud Backup', 'NFT Exchange' tile the hero right side behind the phone. The signature move: turning a feature list into wallpaper.
+Set at very low opacity (~8–12%) in Geist 600, color #131517. Words like 'Transaction History', 'Cloud Backup', 'NFT Exchange' tile the hero right side behind the phone. The signature move: turning a feature list into wallpaper.
 
 ### Quote / Attribution Block
 
 **Role:** Social proof — investor or founder endorsement
 
-Quote in Roobert 400/16px italic-feel regular #131517 with opening curly quote, em-dash attribution below in #737577, 13px. Sits flush-left, no border or container.
+Quote in Geist 400/16px italic-feel regular #131517 with opening curly quote, em-dash attribution below in #737577, 13px. Sits flush-left, no border or container.
 
 ### Footer Link Bar
 
 **Role:** Minimal site footer
 
-Horizontal row of inline links in Roobert 400/13px #737577, separated by ~16px gap. No dividers, no background — the footer is just type on the porcelain canvas.
+Horizontal row of inline links in Geist 400/13px #737577, separated by ~16px gap. No dividers, no background — the footer is just type on the porcelain canvas.
 
 ## Do's and Don'ts
 
 ### Do
 
-- Use Roobert at 700/56px with letter-spacing -1px for the hero headline — this is the signature display treatment.
+- Use Geist at 700/56px with letter-spacing -1px for the hero headline — this is the signature display treatment.
 - Use #cc62d5 (Voltage Magenta) for exactly one element per viewport — the primary CTA — and let it carry the brand alone.
 - Use 19px border-radius for all buttons; this half-pill is the system's signature shape language.
 - Use 40px border-radius for product cards and phone-mockup cradles — the soft enclosure is what makes the layout feel gallery-like.
-- Use uppercase 12px Roobert 500 with 0.083em letter-spacing for section labels, 'NEW' badges, and museum-style captions.
+- Use uppercase 12px Geist 500 with 0.083em letter-spacing for section labels, 'NEW' badges, and museum-style captions.
 - Stack a 24px card padding inside 48–64px section padding to create the calm, spacious rhythm.
 - Keep the page at least 85% achromatic; let magenta and orange function as punctuation, not decoration.
 
 ### Don't
 
 - Do not use #cc62d5 for body text, borders, or non-action surfaces — overusing it dilutes the brand accent.
-- Do not use system fonts or fall back to Arial/Helvetica — Roobert's geometric letterforms (with ss01/ss02 alternates) carry the identity.
+- Do not use fallback Arial/Helvetica — Geist's clean geometric letterforms carry the identity.
 - Do not use sharp 0px or 4px radii on buttons; 19px is the rule. 4px is reserved for the peach NEW badge only.
 - Do not add drop shadows to cards or buttons — the design is intentionally flat, using surface color and radius for separation.
 - Do not place more than one filled magenta button per screen; pair it with a ghost outlined button in #131517.
@@ -216,11 +215,11 @@ Two-column hero (text-left, phone-mockup-right) inside a 1200px max-width contai
 
 2. **Phone mockup card:** Outer panel #f4f5f6, border-radius 40px, padding 64px. Inside, an iPhone frame with a #ffffff screen and a subtle 0 12px 32px rgba(0,0,0,0.06) shadow.
 
-3. **NEW badge:** #fef0e8 background, #ec660d text, Roobert 600 12px uppercase, letter-spacing 1px, border-radius 4px, padding 2px 8px.
+3. **NEW badge:** #fef0e8 background, #ec660d text, Geist 600 12px uppercase, letter-spacing 1px, border-radius 4px, padding 2px 8px.
 
-4. **All-caps feature label:** Roobert 500, 12px, uppercase, letter-spacing 0.083em, color #737577. Use for 'EXPLORE SHOTMIND FEATURES' style section dividers.
+4. **All-caps feature label:** Geist 500, 12px, uppercase, letter-spacing 0.083em, color #737577. Use for 'EXPLORE SHOTMIND FEATURES' style section dividers.
 
-5. **Section heading block:** Centered on #f4f5f6, heading in Roobert 700 40px line-height 1.1 letter-spacing -0.72px color #131517, with a 64px gap to the next section.
+5. **Section heading block:** Centered on #f4f5f6, heading in Geist 700 40px line-height 1.1 letter-spacing -0.72px color #131517, with a 64px gap to the next section.
 
 ## Gradient System
 
@@ -254,8 +253,8 @@ One gradient is used in the system: the Plasma Gradient on the brand logo mark. 
   --color-mist: #b3b5b7;
 
   /* Typography — Font Families */
-  --font-roobert: "Roobert", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-apple-system: "-apple-system", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Roboto Mono, monospace;
 
   /* Typography — Scale */
   --text-caption: 12px;
@@ -337,8 +336,8 @@ One gradient is used in the system: the Plasma Gradient on the brand logo mark. 
   --color-mist: #b3b5b7;
 
   /* Typography */
-  --font-roobert: "Roobert", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-apple-system: "-apple-system", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Roboto Mono, monospace;
 
   /* Typography — Scale */
   --text-caption: 12px;

@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Screenshot Indexer",
-  description: "Screenshot Indexer app",
+  title: "ShotMind — Smart Screenshot Indexer",
+  description: "AI-powered screenshot collection and search engine",
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
@@ -30,16 +30,19 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-gray-50">
+      <body className="min-h-full flex flex-col bg-porcelain text-ink-black selection:bg-voltage-magenta selection:text-pure-white">
         {user && (
-          <nav className="bg-white border-b sticky top-0 z-50">
+          <nav className="bg-pure-white/90 backdrop-blur-md border-b border-mist sticky top-0 z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex justify-between h-16 items-center">
-                <Link href="/" className="text-xl font-bold">
-                  Screenshot Indexer
+                <Link href="/" className="flex items-center gap-3 group">
+                  <div className="w-9 h-9 rounded-2xl plasma-gradient-bg flex items-center justify-center text-pure-white font-bold text-lg shadow-sm group-hover:scale-105 transition-transform">
+                    S
+                  </div>
+                  <span className="text-xl font-bold tracking-tight text-ink-black">shotmind</span>
                 </Link>
                 <div className="flex items-center gap-4">
-                  <span className="text-sm text-gray-600">{user.email}</span>
+                  <span className="text-sm text-stone font-medium">{user.email}</span>
                   <form
                     action={async () => {
                       "use server";

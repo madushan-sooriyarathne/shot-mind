@@ -2,17 +2,19 @@ import type * as React from "react";
 import { tv, type VariantProps } from "tailwind-variants";
 
 export const buttonVariants = tv({
-  base: "font-medium rounded-lg transition-colors focus:outline-none focus:ring-2",
+  base: "font-medium rounded-2xl transition-all focus:outline-none focus:ring-2 focus:ring-voltage-magenta disabled:opacity-50 disabled:pointer-events-none inline-flex items-center justify-center cursor-pointer",
   variants: {
     color: {
-      primary: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500",
-      secondary: "bg-gray-200 text-gray-900 hover:bg-gray-300 focus:ring-gray-400",
-      danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
+      primary: "bg-voltage-magenta text-pure-white hover:opacity-90 active:scale-[0.98]",
+      secondary:
+        "bg-pure-white text-ink-black border border-ink-black hover:bg-porcelain active:scale-[0.98]",
+      dark: "bg-ink-black text-pure-white hover:bg-graphite active:scale-[0.98]",
+      danger: "bg-signal-red text-pure-white hover:opacity-90 active:scale-[0.98]",
     },
     size: {
-      sm: "text-xs px-2.5 py-1.5",
-      md: "text-sm px-4 py-2",
-      lg: "text-base px-5 py-2.5",
+      sm: "text-xs px-3 py-1.5",
+      md: "text-sm px-4 py-2.5",
+      lg: "text-base px-5 py-3",
     },
   },
   defaultVariants: {
