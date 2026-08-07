@@ -36,8 +36,8 @@ export async function updateSession(request: NextRequest) {
 
   const isAuthRoute =
     request.nextUrl.pathname.startsWith("/login") || request.nextUrl.pathname.startsWith("/signup");
-  const isJobRoute = request.nextUrl.pathname.startsWith("/api/jobs");
-  const isProtectedRoute = !isAuthRoute && !isJobRoute;
+  const isApiRoute = request.nextUrl.pathname.startsWith("/api/");
+  const isProtectedRoute = !isAuthRoute && !isApiRoute;
 
   if (!user && isProtectedRoute) {
     const url = request.nextUrl.clone();
